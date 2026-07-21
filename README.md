@@ -1,4 +1,7 @@
-# Luna
+# Yetka Luna
+
+Yetka'nın web terminal arayüzüdür. JumpServer Luna `v4.10.16` tabanlıdır;
+orijinal GPLv3 lisansı ve telif bildirimleri korunur.
 
 Luna 是 JumpServer 的 Web Terminal 项目,
 主要使用 [Angular](https://angular.io/), [Material](https://material.angular.io/) 完成,

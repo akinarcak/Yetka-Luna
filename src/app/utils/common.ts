@@ -195,7 +195,7 @@ export function canvasWaterMark({
                                   // 使用 ES6 的函数默认值方式设置参数的默认取值
                                   // 具体参见 https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Functions/Default_parameters
                                   container = document.body,
-                                  content = 'JumpServer',
+                                  content = 'Yetka',
                                   settings = {}
                                 } = {}) {
   container.style.position = 'relative';
