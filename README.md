@@ -3,7 +3,7 @@
 Yetka'nın web terminal arayüzüdür. Upstream Luna `v4.10.16` tabanlıdır;
 orijinal GPLv3 lisansı ve telif bildirimleri korunur.
 
-Luna 是 JumpServer 的 Web Terminal 项目,
+Luna 是 Yetka 的 Web Terminal 项目，基于上游开源代码并保留必要归属声明。
 主要使用 [Angular](https://angular.io/), [Material](https://material.angular.io/) 完成,
 名字来源于 Dota 英雄 [Luna](https://www.dota2.com/hero/luna)
 
