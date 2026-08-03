@@ -10,7 +10,7 @@ Luna 是 Yetka 的 Web Terminal 项目，基于上游开源代码并保留必要
 ## 开发运行
 
 ```
-0. 前置条件: 部署运行好 JumpServer API 服务器
+0. 前置条件: 部署运行好 Yetka API 服务器
 
 1. 安装依赖
 $ npm install
@@ -36,4 +36,4 @@ $ npm run-script build
 
 ## License & Copyright
 
-Be consistent with [jumpserver](https://github.com/jumpserver/jumpserver)
+This component follows Yetka's upstream attribution and GPL-3.0-or-later licensing.
